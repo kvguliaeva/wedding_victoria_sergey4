@@ -1,0 +1,471 @@
+@media (max-width:479px){
+  #hero{height:171.875vw}
+  #invitation{height:355.3125vw}
+  #schedule{height:331.25vw}
+  #wishes{height:230.625vw}
+  #dress-code{height:121.875vw}
+  #contacts{height:120.9375vw}
+  #rsvp{height:304.0625vw}
+  #countdown{height:155vw}
+  .section-canvas{position:absolute;left:0;top:0;width:320px!important;height:var(--mobile-height)!important;transform-origin:top left}
+  .rsvp-form{font-size:14px}
+  .form-field{margin-bottom:14px}
+  .form-field label:not(.choice),.form-field legend{font-size:14px;padding-bottom:4px}
+  .rsvp-form input[type="text"]{height:36px;padding:0 10px}
+  .choice{gap:7px;min-height:20px}
+  .choice-mark{flex-basis:15px;width:15px;height:15px;margin-top:1px}
+  input[type="radio"]:checked + .choice-mark::after{inset:3px}
+  input[type="checkbox"]:checked + .choice-mark::after{left:4px;top:0;width:5px;height:10px}
+  #other-drink{height:24px}
+  .submit-button{width:174px;height:32px;font-size:13px}
+  .form-hint{margin-top:9px;font-size:9px}
+  .field-error,.form-status{min-height:12px;font-size:9px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}.wave-drift-right,.wave-drift-left,.shell-rock,.pulse,.spin{animation:none}.preloader{transition:none}}
+
+@font-face{
+  font-family:'WeddingSerif';
+  src:url('../assets/fonts/vetrino.woff') format('woff');
+  font-style:normal;
+  font-weight:400;
+  font-display:swap;
+}
+
+@font-face{
+  font-family:'CormorantInfant';
+  src:url('../assets/fonts/cormorant-infant-light.woff2') format('woff2');
+  font-style:normal;
+  font-weight:300;
+  font-display:swap;
+}
+
+.couple-name{
+  display:flex;
+  min-height:88px;
+  align-items:center;
+  justify-content:center;
+  gap:.14em;
+  color:#214f73;
+  font-family:'WeddingSerif','CormorantInfant',Georgia,serif;
+  font-size:30px;
+  font-weight:400;
+  line-height:.95;
+  white-space:nowrap;
+}
+.couple-name b{color:#8d6b52;font:inherit}
+
+.calendar-month,.location-heading,.dress-code-heading,.schedule-title{
+  color:var(--color-text);
+  font-family:'WeddingSerif','CormorantInfant',Georgia,serif;
+  font-weight:400;
+  text-align:center;
+}
+.calendar-month{
+  display:flex;
+  min-height:40px;
+  align-items:center;
+  justify-content:center;
+  color:#fffcf8;
+  font-size:38px;
+  line-height:1;
+  white-space:nowrap;
+}
+.wedding-week{
+  display:grid;
+  min-height:82px;
+  grid-template-columns:repeat(7,1fr);
+  align-items:start;
+  color:#fffcf8;
+  font-family:'AnonimusPro',monospace;
+  text-align:center;
+}
+.wedding-week span{position:relative;display:grid;gap:8px;font-size:16px;line-height:1}
+.wedding-week b{position:relative;z-index:1;display:grid;min-height:34px;place-items:center;font-size:29px;font-weight:400;line-height:1}
+.wedding-week .wedding-day b::before{
+  position:absolute;
+  z-index:-1;
+  width:42px;
+  height:34px;
+  border-radius:50% 50% 48% 48%;
+  background:#fffcf8;
+  content:"";
+  transform:rotate(-7deg);
+}
+.wedding-week .wedding-day b{color:#96b2d4}
+
+.location-heading{
+  display:flex;
+  min-height:46px;
+  align-items:center;
+  justify-content:center;
+  font-size:48px;
+  line-height:1;
+  white-space:nowrap;
+}
+#invitation .invitation-copy-03 .element-content{line-height:1.35!important}
+
+#invitation .invitation-media-07 .element-content{
+  position:relative;
+  overflow:hidden;
+  background:var(--color-accent);
+}
+#invitation .invitation-media-07 .element-image{position:relative;z-index:1}
+#invitation .invitation-media-07 .element-content::before,
+#invitation .invitation-media-07 .element-content::after{
+  position:absolute;
+  right:0;
+  left:0;
+  z-index:2;
+  height:12%;
+  content:"";
+  pointer-events:none;
+}
+#invitation .invitation-media-07 .element-content::before{
+  top:0;
+  background:linear-gradient(to bottom,rgba(150,178,212,1),rgba(150,178,212,0));
+}
+#invitation .invitation-media-07 .element-content::after{
+  bottom:0;
+  background:linear-gradient(to top,rgba(150,178,212,1),rgba(150,178,212,0));
+}
+
+#invitation .invitation-action-01{
+  top:1495px!important;
+  left:calc(50% - 130px)!important;
+  width:260px!important;
+  height:46px!important;
+}
+#invitation .invitation-action-01 .element-content{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:0 18px;
+  border:2px solid var(--color-accent);
+  border-radius:5px;
+  line-height:1.2;
+  white-space:nowrap;
+}
+
+#wishes .wishes-palace-01{
+  z-index:4;
+  top:550px;
+  left:calc(50% - 190px);
+  width:380px;
+  height:270px;
+}
+#wishes .wishes-palace-01 .element-content{
+  display:block;
+  position:relative;
+  width:100%;
+  height:100%;
+  overflow:hidden;
+}
+#wishes .wishes-palace-01 .details-palace-art{
+  display:block;
+  width:100%;
+  height:100%;
+  overflow:visible;
+}
+
+#schedule{height:1800px}
+#schedule .section-canvas{height:1800px!important}
+#schedule .schedule-landmark-01{
+  z-index:2;
+  top:1360px;
+  left:calc(50% - 300px);
+  width:600px;
+  height:auto;
+}
+#schedule .schedule-landmark-01 .element-image{width:100%;height:auto;object-fit:contain}
+
+.schedule-title{
+  display:flex;
+  min-height:66px;
+  align-items:center;
+  justify-content:center;
+  font-size:35px;
+  line-height:.96;
+  white-space:normal;
+}
+#schedule [class*="schedule-copy-"] .element-content{line-height:1.3!important}
+#schedule .schedule-media-04{left:calc(50% - 90px)!important;width:180px!important}
+
+/* The source layout grouped every timeline pair. The clean HTML keeps the
+   elements semantic and flat, so these rules preserve the group's exact
+   coordinates without restoring generated wrapper markup. */
+#schedule .schedule-media-01{top:271px;left:calc(50% - 600px + 513px)}
+#schedule .schedule-copy-01{top:338px;left:calc(50% - 600px + 462px);width:276px}
+#schedule .schedule-media-02{top:438px;left:calc(50% - 600px + 507px)}
+#schedule .schedule-copy-02{top:504px;left:calc(50% - 600px + 441px);width:318px}
+#schedule .schedule-media-03{top:631px;left:calc(50% - 600px + 552px)}
+#schedule .schedule-copy-03{top:697px;left:calc(50% - 600px + 441px);width:318px}
+#schedule .schedule-media-04{top:826px;left:calc(50% - 600px + 565px)}
+#schedule .schedule-copy-04{top:894px;left:calc(50% - 600px + 480px);width:240px}
+#schedule .schedule-media-05{top:1021px;left:calc(50% - 600px + 555px)}
+#schedule .schedule-copy-05{top:1090px;left:calc(50% - 600px + 450px);width:302px}
+#schedule .schedule-media-06{top:1218px;left:calc(50% - 600px + 507px)}
+#schedule .schedule-copy-06{top:1288px;left:calc(50% - 600px + 447px);width:307px}
+
+.dress-code-heading{
+  display:flex;
+  min-height:42px;
+  align-items:center;
+  justify-content:center;
+  font-size:37px;
+  line-height:1;
+  white-space:nowrap;
+}
+#dress-code .dress-code-media-01{left:0!important;width:100%!important}
+#dress-code .dress-code-copy-01 .element-content{line-height:1.45!important}
+#dress-code .dress-code-media-02,
+#dress-code .dress-code-media-03,
+#dress-code .dress-code-media-04,
+#dress-code .dress-code-media-05{display:none!important}
+
+.contacts-heading{
+  display:flex;
+  min-height:46px;
+  align-items:center;
+  justify-content:center;
+  color:var(--color-text);
+  font-family:'WeddingSerif','CormorantInfant',Georgia,serif;
+  font-size:48px;
+  font-weight:400;
+  line-height:1;
+  text-align:center;
+}
+#contacts .contacts-heading-01{z-index:3;top:176px;left:calc(50% - 300px);width:600px}
+#contacts .contacts-copy-01{top:230px!important;left:calc(50% - 250px)!important;width:500px!important}
+#contacts .contacts-media-07{top:340px!important;left:calc(50% - 84px)!important}
+#contacts .contacts-media-06{top:340px!important;left:calc(50% + 12px)!important}
+
+#dress-code{height:640px}
+#dress-code .section-canvas{height:640px!important}
+#dress-code .dress-code-landmark-01{
+  z-index:2;
+  top:165px;
+  left:calc(50% - 350px);
+  width:700px;
+  height:auto;
+}
+#dress-code .dress-code-landmark-01 .element-content{display:block;position:relative;width:100%;height:auto;overflow:hidden}
+#dress-code .dress-code-landmark-01 .element-image{
+  width:100%;
+  height:auto;
+  object-fit:contain;
+  opacity:1;
+}
+#dress-code .dress-code-landmark-01 .element-content::after{
+  content:"";
+  position:absolute;
+  inset:-2px;
+  background:radial-gradient(ellipse 69% 64% at 50% 58%,transparent 38%,rgba(255,252,248,.18) 57%,rgba(255,252,248,.82) 79%,var(--color-background) 100%);
+  pointer-events:none;
+}
+
+@media (max-width:639px){
+  .couple-name{font-size:27px}
+  .calendar-month{font-size:31px}
+  .location-heading{font-size:38px}
+  .schedule-title{font-size:27px}
+  .dress-code-heading{font-size:31px}
+  .contacts-heading{font-size:38px}
+  #contacts .contacts-heading-01{top:174px;left:0;width:100%}
+  #contacts .contacts-copy-01{left:calc(50% - 208px)!important;width:416px!important}
+  #contacts .contacts-media-07{top:365px!important;left:calc(50% - 84px)!important}
+  #contacts .contacts-media-06{top:365px!important;left:calc(50% + 12px)!important}
+}
+
+@media (max-width:1199px) and (min-width:960px){
+  #schedule .schedule-media-01{left:calc(50% - 480px + 393px)}
+  #schedule .schedule-copy-01{left:calc(50% - 480px + 342px)}
+  #schedule .schedule-media-02{left:calc(50% - 480px + 387px)}
+  #schedule .schedule-copy-02{left:calc(50% - 480px + 321px)}
+  #schedule .schedule-media-03{left:calc(50% - 480px + 432px)}
+  #schedule .schedule-copy-03{left:calc(50% - 480px + 321px)}
+  #schedule .schedule-media-04{left:calc(50% - 480px + 445px)}
+  #schedule .schedule-copy-04{left:calc(50% - 480px + 360px)}
+  #schedule .schedule-media-05{left:calc(50% - 480px + 435px)}
+  #schedule .schedule-copy-05{left:calc(50% - 480px + 330px)}
+  #schedule .schedule-media-06{left:calc(50% - 480px + 387px)}
+  #schedule .schedule-copy-06{left:calc(50% - 480px + 327px)}
+}
+
+@media (max-width:959px) and (min-width:640px){
+  #schedule .schedule-media-01{left:calc(50% - 320px + 233px)}
+  #schedule .schedule-copy-01{left:calc(50% - 320px + 182px)}
+  #schedule .schedule-media-02{left:calc(50% - 320px + 227px)}
+  #schedule .schedule-copy-02{left:calc(50% - 320px + 161px)}
+  #schedule .schedule-media-03{left:calc(50% - 320px + 272px)}
+  #schedule .schedule-copy-03{left:calc(50% - 320px + 161px)}
+  #schedule .schedule-media-04{left:calc(50% - 320px + 285px)}
+  #schedule .schedule-copy-04{left:calc(50% - 320px + 200px)}
+  #schedule .schedule-media-05{left:calc(50% - 320px + 275px)}
+  #schedule .schedule-copy-05{left:calc(50% - 320px + 170px)}
+  #schedule .schedule-media-06{left:calc(50% - 320px + 227px)}
+  #schedule .schedule-copy-06{left:calc(50% - 320px + 167px)}
+}
+
+@media (max-width:639px) and (min-width:480px){
+  #schedule .schedule-media-01{left:calc(50% - 240px + 153px)}
+  #schedule .schedule-copy-01{left:calc(50% - 240px + 102px)}
+  #schedule .schedule-media-02{left:calc(50% - 240px + 147px)}
+  #schedule .schedule-copy-02{left:calc(50% - 240px + 81px)}
+  #schedule .schedule-media-03{left:calc(50% - 240px + 192px)}
+  #schedule .schedule-copy-03{left:calc(50% - 240px + 81px)}
+  #schedule .schedule-media-04{left:calc(50% - 240px + 205px)}
+  #schedule .schedule-copy-04{left:calc(50% - 240px + 120px)}
+  #schedule .schedule-media-05{left:calc(50% - 240px + 195px)}
+  #schedule .schedule-copy-05{left:calc(50% - 240px + 90px)}
+  #schedule .schedule-media-06{left:calc(50% - 240px + 147px)}
+  #schedule .schedule-copy-06{left:calc(50% - 240px + 87px)}
+}
+
+@media (max-width:479px){
+  .couple-name{min-height:45px;font-size:16px}
+  .calendar-month{min-height:25px;font-size:21px}
+  .wedding-week{min-height:57px}
+  .wedding-week span{gap:5px;font-size:10px}
+  .wedding-week b{min-height:25px;font-size:19px}
+  .wedding-week .wedding-day b::before{width:29px;height:25px}
+  .location-heading{min-height:28px;font-size:25px}
+  #invitation .invitation-copy-03{height:auto!important}
+  #invitation .invitation-copy-03 .element-content{font-size:11px!important;line-height:1.25!important}
+  .schedule-title{min-height:40px;font-size:18px;line-height:1}
+  .dress-code-heading{min-height:28px;font-size:21px}
+  .contacts-heading{min-height:28px;font-size:25px}
+  #invitation .invitation-action-01{top:899px!important;left:calc(50% - 90px)!important;width:180px!important;height:38px!important}
+  #invitation .invitation-action-01 .element-content{padding:0 10px;font-size:12px;line-height:1.2}
+  #wishes .wishes-palace-01{top:405px;left:calc(50% - 115px);width:230px;height:180px}
+  #invitation .invitation-media-10{top:958px!important}
+  #invitation .invitation-media-11{top:1014px!important}
+  #contacts .contacts-heading-01{top:96px;left:0;width:320px}
+  #contacts .contacts-copy-01{top:151px!important;left:15px!important;width:290px!important;height:auto!important}
+  #contacts .contacts-media-07{top:224px!important;left:110px!important;width:40px!important}
+  #contacts .contacts-media-06{top:224px!important;left:170px!important;width:40px!important}
+  #schedule{height:331.25vw}
+  #dress-code{height:121.875vw}
+  #dress-code .section-canvas{height:var(--mobile-height)!important}
+  #schedule .schedule-media-01{top:187px;left:calc(50% - 160px + 109px)}
+  #schedule .schedule-copy-01{top:229px;left:calc(50% - 160px + 77px);width:166px}
+  #schedule .schedule-media-02{top:277px;left:calc(50% - 160px + 106px)}
+  #schedule .schedule-copy-02{top:318px;left:calc(50% - 160px + 74px);width:173px}
+  #schedule .schedule-media-03{top:386px;left:calc(50% - 160px + 132px)}
+  #schedule .schedule-copy-03{top:427px;left:calc(50% - 160px + 60px);width:200px}
+  #schedule .schedule-media-04{top:495px;left:calc(50% - 160px + 140px)}
+  #schedule .schedule-copy-04{top:536px;left:calc(50% - 160px + 88px);width:144px}
+  #schedule .schedule-media-05{top:604px;left:calc(50% - 160px + 134px)}
+  #schedule .schedule-copy-05{top:646px;left:calc(50% - 160px + 67px);width:187px}
+  #schedule .schedule-media-06{top:714px;left:calc(50% - 160px + 107px)}
+  #schedule .schedule-copy-06{top:756px;left:calc(50% - 160px + 67px);width:187px}
+  #schedule .schedule-landmark-01{top:820px;left:15px;width:290px}
+  #dress-code .dress-code-landmark-01{top:148px;left:10px;width:300px;height:auto}
+}
+
+/* Content replacements aligned to the original mobile composition. */
+.schedule-title{
+  font-family:'CormorantInfant','WeddingSerif',Georgia,serif;
+  font-weight:300;
+  text-transform:none;
+}
+.wedding-week .wedding-day b::before{display:none}
+.wedding-week .wedding-day b{color:#96b2d4;transform:translateY(29px)}
+#invitation .invitation-media-05{z-index:4}
+
+#invitation .invitation-media-04{left:calc(50% - 600px + 689px)}
+#invitation .invitation-media-06{left:calc(50% - 600px + 480px);width:240px}
+
+.yandex-form-placeholder{
+  display:flex;
+  min-height:520px;
+  width:100%;
+  align-items:center;
+  justify-content:center;
+  flex-direction:column;
+  padding:34px;
+  border:1px solid rgba(141,107,82,.55);
+  background:rgba(255,252,248,.38);
+  color:var(--color-text);
+  text-align:center;
+}
+.yandex-form-placeholder__label{
+  margin-bottom:28px;
+  font-family:'AnonimusPro',monospace;
+  font-size:14px;
+  letter-spacing:.18em;
+}
+.yandex-form-placeholder strong{
+  font-family:'CormorantInfant','WeddingSerif',Georgia,serif;
+  font-size:38px;
+  font-weight:300;
+  line-height:1.05;
+}
+.yandex-form-placeholder p{
+  max-width:360px;
+  margin-top:24px;
+  font-size:16px;
+  line-height:1.45;
+}
+.yandex-form-frame{display:block;width:100%;min-height:700px;border:0}
+
+@media (max-width:1199px) and (min-width:960px){
+  .wedding-week .wedding-day b{transform:translateY(21px)}
+  #invitation .invitation-action-01{top:1504px!important}
+  #invitation .invitation-media-04{left:calc(50% - 480px + 569px)}
+  #invitation .invitation-media-06{left:calc(50% - 480px + 380px);width:200px}
+  #wishes .wishes-palace-01{top:580px;left:calc(50% - 190px);width:380px;height:270px}
+  #schedule{height:1800px}
+  #schedule .section-canvas{height:1800px!important}
+  #schedule .schedule-landmark-01{top:1360px;left:calc(50% - 270px);width:540px}
+}
+
+@media (max-width:959px) and (min-width:640px){
+  .wedding-week .wedding-day b{transform:translateY(21px)}
+  #invitation .invitation-action-01{top:1553px!important}
+  #invitation .invitation-media-04{left:calc(50% - 320px + 410px)}
+  #invitation .invitation-media-06{top:684px;left:calc(50% - 320px + 220px);width:200px}
+  #wishes .wishes-palace-01{top:555px;left:calc(50% - 190px);width:380px;height:270px}
+  #schedule{height:1780px}
+  #schedule .section-canvas{height:1780px!important}
+  #schedule .schedule-landmark-01{top:1360px;left:calc(50% - 260px);width:520px}
+}
+
+@media (max-width:639px) and (min-width:480px){
+  .wedding-week .wedding-day b{transform:translateY(21px)}
+  #invitation .invitation-action-01{top:1377px!important}
+  #invitation .invitation-media-04{left:calc(50% - 240px + 329px)}
+  #invitation .invitation-media-06{top:630px;left:calc(50% - 240px + 140px);width:200px}
+  #wishes .wishes-palace-01{top:545px;left:calc(50% - 180px);width:360px;height:255px}
+  #schedule{height:1690px}
+  #schedule .section-canvas{height:1690px!important}
+  #schedule .schedule-landmark-01{top:1350px;left:calc(50% - 225px);width:450px}
+  #dress-code{height:560px}
+  #dress-code .section-canvas{height:560px!important}
+  #dress-code .dress-code-landmark-01{top:175px;left:calc(50% - 215px);width:430px;height:auto}
+}
+
+@media (max-width:479px){
+  .wedding-week .wedding-day b{transform:translateY(21px)}
+  #hero .hero-media-05,#hero .hero-media-07{left:-40px;width:400px}
+  #hero .hero-media-05{animation:wave-mobile-right 3.2s linear infinite}
+  #hero .hero-media-07{animation:wave-mobile-left 3.2s linear infinite}
+  #invitation .invitation-media-04{left:calc(50% - 160px + 220px)}
+  #invitation .invitation-media-06{left:calc(50% - 160px + 90px);width:140px}
+  .calendar-month{font-size:18px}
+  #invitation .design-item[data-kind="text"] .element-content[style],
+  #schedule .design-item[data-kind="text"] .element-content[style],
+  #wishes .design-item[data-kind="text"] .element-content[style],
+  #dress-code .design-item[data-kind="text"] .element-content[style],
+  #contacts .design-item[data-kind="text"] .element-content[style],
+  #rsvp .design-item[data-kind="text"] .element-content[style]{line-height:1.4!important}
+  #countdown .design-item[data-kind="text"] .element-content[style]{line-height:1.2!important}
+  .yandex-form-placeholder{min-height:460px;padding:22px}
+  .yandex-form-placeholder__label{margin-bottom:20px;font-size:10px}
+  .yandex-form-placeholder strong{font-size:26px}
+  .yandex-form-placeholder p{margin-top:18px;font-size:12px}
+  .yandex-form-frame{min-height:620px}
+  #schedule .schedule-media-05{left:calc(50% - 160px + 110px);width:100px}
+}
+
+@keyframes wave-mobile-right{50%{transform:translateX(40px)}}
+@keyframes wave-mobile-left{50%{transform:translateX(-40px)}}
